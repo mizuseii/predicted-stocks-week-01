@@ -94,7 +94,8 @@ def main(argv) -> int:
         print(f"error: bind order -> HTTP {exc.code}: {detail}", file=sys.stderr)
         return 1
 
-    out = {"handle": handle, "order": nonce, "receipt": receipt}
+    out = {"handle": handle, "order": receipt.get("order", {}),
+           "receipt": receipt.get("receipt", receipt)}
     path = Path(__file__).resolve().parent / "PREDICTED.json"
     path.write_text(json.dumps(out, indent=2) + "\n")
     print(f"bound handle={handle} order={nonce} -> {path}")
