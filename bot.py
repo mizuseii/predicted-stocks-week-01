@@ -344,7 +344,7 @@ class Bot:
             "asset_class": "stock",
             "side": "buy",
             "type": "market",
-            "notional": round(notional, 2),
+            "notional": f"{round(notional, 2):.2f}",
             "time_in_force": "day",
         }
         self.client.place_order(body)
@@ -373,7 +373,7 @@ class Bot:
             "asset_class": "stock",
             "side": "sell",
             "type": "market",
-            "qty": round(qty, 6),
+            "qty": str(round(qty, 6)),
             "time_in_force": "day",
         }
         log(f"sell {symbol} qty={qty} ({reason})")

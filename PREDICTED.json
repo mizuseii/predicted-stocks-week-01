@@ -1,1 +1,41 @@
-{"handle":"PENDING-BIND","order":"PENDING-BIND","receipt":{"note":"Placeholder. The coordinator replaces this file with the real bind-by-receipt output of bind.py before submission.","status":"pending-bind"}}
+{
+  "handle": "harborlight-steady-equity",
+  "order": "mf1:v3p3yrbzzxsw4ozzdxcdg42y3qxiefxixsdsar44",
+  "receipt": {
+    "order": {
+      "accepted_at": "2026-12-23T06:15:03.094303Z",
+      "agent_id": "agt_xrjhb2yb75jaajripmxomjzme4",
+      "asset_class": "crypto",
+      "client_order_id": "mf1:v3p3yrbzzxsw4ozzdxcdg42y3qxiefxixsdsar44",
+      "event_seq": 857635,
+      "extended_hours": false,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_uu5xw7t3ljst7bwdfyxel2gtma",
+      "limit_price": "1",
+      "order_class": "simple",
+      "qty": "0.0001",
+      "seq": 1,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "BTC-USD",
+      "time_in_force": "gtc",
+      "type": "limit",
+      "updated_at": "2026-12-23T06:15:03.094303Z"
+    },
+    "receipt": {
+      "agent_id": "agt_xrjhb2yb75jaajripmxomjzme4",
+      "body_hash": "e2b9cf1ec6938346a10cdaf03fba0b5c94d40b87689d19a6cdd33f695f958fba",
+      "client_order_id": "mf1:v3p3yrbzzxsw4ozzdxcdg42y3qxiefxixsdsar44",
+      "commitment": "9a4fc219c0f4047ca3eb216bf7d93bc6246ea333f95b1700c4a74563d0dbb15b",
+      "event_seq": 857635,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_uu5xw7t3ljst7bwdfyxel2gtma",
+      "seq": 1,
+      "server_time": "2026-12-23T06:15:03.094303Z",
+      "signature": "mMtHp19PkBuZEnnNk0CAa8o47TNfD0PH3j9Yf7utLohwxrHHCY/wQhYM/6sWqgKY3hw8E8mBsgnuKfSJ53gwDw==",
+      "version": 1
+    }
+  }
+}

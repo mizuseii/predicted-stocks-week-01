@@ -146,7 +146,7 @@ class TestTick(unittest.TestCase):
                 self.assertEqual(order["client_order_id"], f"mf1.abcd1234.{i}")
                 self.assertEqual(order["asset_class"], "stock")
                 self.assertEqual(order["side"], "buy")
-                self.assertEqual(order["notional"], 100.0)  # 1% of 10k
+                self.assertEqual(order["notional"], "100.00")  # 1% of 10k, decimal string
             # Immediate second tick: tranche gap blocks re-buys.
             b.tick(et(2026, 12, 23, 10, 5))
             self.assertEqual(len(client.orders), 4)
@@ -167,7 +167,7 @@ class TestTick(unittest.TestCase):
             sells = [o for o in client.orders if o["side"] == "sell"]
             self.assertEqual(len(sells), 1)
             self.assertEqual(sells[0]["symbol"], "SPY")
-            self.assertEqual(sells[0]["qty"], 2.0)
+            self.assertEqual(sells[0]["qty"], "2.0")
             buys = [o["symbol"] for o in client.orders if o["side"] == "buy"]
             self.assertNotIn("SPY", buys)  # cooldown rest of session
 

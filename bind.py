@@ -71,8 +71,8 @@ def main(argv) -> int:
         "asset_class": "crypto",
         "side": "buy",
         "type": "limit",
-        "qty": 0.0001,
-        "limit_price": 1,
+        "qty": "0.0001",
+        "limit_price": "1",
         "time_in_force": "gtc",
     }
     req = urllib.request.Request(
