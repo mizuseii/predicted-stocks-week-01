@@ -4,6 +4,10 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![exposure](https://img.shields.io/badge/exposure-10%25_max-orange)
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/mizuseii/predicted-stocks-week-01/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/mizuseii/predicted-stocks-week-01/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 A deliberately boring paper-equities bot for the make.fun
 `predicted-stocks-week-01` race on predicted.gg: five NYSE sessions
 (23, 24, 28, 29, 30 Dec 2026; 24 Dec early close 13:00 ET), scored by
